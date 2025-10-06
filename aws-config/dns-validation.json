@@ -1,0 +1,31 @@
+{
+  "Comment": "Add ACM validation records for pexelcloud.com SSL certificate",
+  "Changes": [
+    {
+      "Action": "CREATE",
+      "ResourceRecordSet": {
+        "Name": "_33b0cae3903c5a100931698b2249001a.pexelcloud.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_1b7d6a248923607c121b402ef83e2200.xlfgrmvvlj.acm-validations.aws"
+          }
+        ]
+      }
+    },
+    {
+      "Action": "CREATE",
+      "ResourceRecordSet": {
+        "Name": "_b983c3a02e8e180b7e8eb353649885e5.www.pexelcloud.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_bdb8fdb2e92206c7df6ae34502ff2ab0.xlfgrmvvlj.acm-validations.aws"
+          }
+        ]
+      }
+    }
+  ]
+}
