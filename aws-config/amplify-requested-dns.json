@@ -1,0 +1,31 @@
+{
+  "Comment": "DNS records requested by Amplify for domain verification",
+  "Changes": [
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "_d0fc37eb4eeaca42c9e619e861a3bcf8.pexelcloud.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "_cae329a01583e497aaaf3bfbe36aad89.xlfgrmvvlj.acm-validations.aws."
+          }
+        ]
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "www.pexelcloud.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "dny15qqlu2p7z.cloudfront.net"
+          }
+        ]
+      }
+    }
+  ]
+}

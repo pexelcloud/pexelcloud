@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next'
+import type { Metadata } from 'next'
 import './globals.css'
 import WhatsAppChat from '../components/WhatsAppChat'
 
@@ -7,11 +7,6 @@ export const metadata: Metadata = {
   description: 'PexelCloud ofrece servicios de infraestructura cloud, desarrollo web, automatizaciones IA y UX para empresas pequeñas, medianas y negocios pequeños.',
   keywords: 'infraestructura cloud, desarrollo web, automatización IA, UX, tecnología, empresas',
   authors: [{ name: 'PexelCloud' }],
-}
-
-export const viewport: Viewport = {
-  width: 'device-width',
-  initialScale: 1,
 }
 
 export default function RootLayout({

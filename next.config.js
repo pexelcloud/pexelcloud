@@ -4,11 +4,10 @@ const nextConfig = {
   trailingSlash: true,
   images: {
     unoptimized: true,
+    domains: ['firebasestorage.googleapis.com'],
   },
-  // Deshabilitar App Router para export estático
-  experimental: {
-    appDir: false,
-  },
+  assetPrefix: '',
+  distDir: 'out',
 }
 
 module.exports = nextConfig

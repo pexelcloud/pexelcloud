@@ -1,0 +1,30 @@
+{
+  "Comment": "Final DNS configuration for clean Amplify domain association",
+  "Changes": [
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "pexelcloud.com",
+        "Type": "A",
+        "AliasTarget": {
+          "DNSName": "dny15qqlu2p7z.cloudfront.net",
+          "EvaluateTargetHealth": false,
+          "HostedZoneId": "Z2FDTNDATAQYW2"
+        }
+      }
+    },
+    {
+      "Action": "UPSERT",
+      "ResourceRecordSet": {
+        "Name": "www.pexelcloud.com",
+        "Type": "CNAME",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "dny15qqlu2p7z.cloudfront.net"
+          }
+        ]
+      }
+    }
+  ]
+}
